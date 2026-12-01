@@ -44,4 +44,12 @@ From the repository root, run `Rscript LGBT_last_V.R`. The script requires base 
 
 [Respondent counts by country](Images/validated/respondents-by-country.png) · [Gender discrimination chart](Images/validated/gender-discrimination.png) · [Sexual orientation discrimination chart](Images/validated/orientation-discrimination.png) · [Public transport chart](Images/validated/public-transport.png)
 
-The original charts, report, and slides are historical artifacts. Use the validated charts above for interpretation.
+## Original 3D graph
+
+The original R analysis rendered this interactive `rgl` plot for the Czech Republic. The saved image shows unweighted averages of published subgroup percentages by survey question and response.
+
+![Original 3D plot of Czech Republic survey responses](Images/Q10%20in%20daily%20life%20activities%20which%20is%20the%20most%20comfortably%20%20living%20country%20.png)
+
+[Original 3D plotting code](https://github.com/Majeedraheem/LGBT-Discrimination-In-Europe-Analysis-/blob/6877e0e5e75502c530028b36ac8cea12a035dab7/LGBT_last_V.R#L254-L267) · [Original 3D healthcare pie chart](Images/Healthcare_access.png)
+
+The healthcare pie chart shows shares of summary rows. Use the validated healthcare chart above to interpret responses.
