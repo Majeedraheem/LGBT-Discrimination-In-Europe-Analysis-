@@ -1,29 +1,38 @@
 # LGBT Discrimination in Europe | Survey Analysis in R
 
-An exploratory analysis of published results from the European Union Agency for Fundamental Rights (FRA) 2012 LGBT survey. The project examines reported discrimination, healthcare barriers, openness in public settings, and the locations of reported incidents.
+How did reported discrimination, healthcare barriers, and openness in public settings vary across countries and LGBT subgroups? This project uses R to explore published results from the **2012 FRA survey of 93,079 respondents**.
 
-## Research question
+[Corrected presentation](Presentation_Validated.pptx) · [Browse all 12 charts](Images/validated/) · [Run the R analysis](#reproduce-the-charts)
 
-How did reported experiences vary across surveyed groups and countries, and which comparisons warrant closer investigation?
+## Public transport finding
 
-## A comparison from the data
-
-For the item on avoiding being open for fear of assault, threats, or harassment, the published percentages for selecting **public transport** varied across the country and subgroup combinations below.
+**83%** in the lesbian subgroup in Croatia selected public transport as a place where they avoided being open for fear of assault, threats, or harassment, compared with **53%** in Austria.
 
 | Country | Lesbian subgroup | Gay subgroup |
 | --- | ---: | ---: |
 | Austria | 53% | 74% |
 | Croatia | 83% | 89% |
 
-Source: Question `e3`, answer `Public transport`, in the [analysis CSV](LGBT_ALL_1.csv). These percentages describe responses to a specific survey item. They do not measure incident rates or rank overall safety.
+Source: Question `e3`, answer `Public transport`, in the [analysis CSV](LGBT_ALL_1.csv). The percentages answer a specific survey question about openness.
 
-## Original findings and report
+## Verified findings from the presentation
 
-The original project explored reported discrimination, healthcare access, openness in public settings, and where respondents said their last incident happened.
+| Topic | Finding supported by the supplied tables |
+| --- | --- |
+| Sample composition | The sample-size table records 93,079 respondents. Subgroup counts describe the survey sample. |
+| Gender and sexual-orientation discrimination | The graphics include all 135 published country–subgroup “Yes” values for each question. The comparisons are descriptive and do not yield an overall country ranking. |
+| Location of last reported incident | Among published values for the gay subgroup, home versus street, square, or another public place was 10% versus 34% in the Czech Republic, 10% versus 34% in Finland, 15% versus 41% in Ireland, and 4% versus 69% in Latvia. These are responses about the last incident, with a different response base from overall incident prevalence. |
+| Healthcare access | For Austria, difficulty gaining access was reported by 2% in each of the lesbian and gay subgroups and 8% in the transgender subgroup. These are country–subgroup percentages for one answer. |
+| Public figures | In Cyprus, 74% in the gay subgroup strongly agreed that public figures speaking in support would help them feel more comfortable. This question is distinct from whether respondents perceived public figures as open about being LGBT. |
+| Daily life in the Czech Republic | The 3D chart shows published subgroup percentages by setting and answer. For school or university personnel, “Yes” values ranged from 15% to 23% across the five subgroups. |
 
-[Read the original findings](https://github.com/Majeedraheem/LGBT-Discrimination-In-Europe-Analysis-/blob/6877e0e5e75502c530028b36ac8cea12a035dab7/README.md#insights) · [Open the full analysis report](LGBT%20Analysis%20Report.docx) · [Browse the 21 original images](Images/)
+[Incident locations](Images/validated/incident-locations.png) · [Home vs. public place](Images/validated/incident-home-public.png) · [Public-figure openness](Images/validated/public-figures-openness.png) · [Public-figure support](Images/validated/public-figures-support.png) · [Subgroup composition by country](Images/validated/subgroups-by-country.png)
 
-The original findings are included for reference. Some original charts count summary rows, and broad country rankings exceed what this survey can establish. The checked comparison above uses published responses to a specific survey item.
+## How to read the 3D graph
+
+The two horizontal axes show the **setting** and **answer**. The height shows the published **percentage**, and the color identifies the **subgroup**. For example, find *School/university* and *Yes* in the axis key to see the five subgroup values, which range from **15% to 23%**.
+
+![Regenerated Czech Republic 3D graph](Images/validated/czech-daily-life-3d.png)
 
 ## Data and approach
 
@@ -52,6 +61,14 @@ From the repository root, run `Rscript LGBT_last_V.R`. The script requires base 
 
 [Respondent counts by country](Images/validated/respondents-by-country.png) · [Gender discrimination chart](Images/validated/gender-discrimination.png) · [Sexual orientation discrimination chart](Images/validated/orientation-discrimination.png) · [Public transport chart](Images/validated/public-transport.png)
 
+## Original findings and report
+
+The original project explored reported discrimination, healthcare access, openness in public settings, and where respondents said their last incident happened.
+
+[Read the original findings](https://github.com/Majeedraheem/LGBT-Discrimination-In-Europe-Analysis-/blob/6877e0e5e75502c530028b36ac8cea12a035dab7/README.md#insights) · [Open the full analysis report](LGBT%20Analysis%20Report.docx) · [Browse the 21 original images](Images/)
+
+The original findings are included for reference. Some original charts count summary rows, and broad country rankings exceed what this survey can establish. The verified findings are listed above.
+
 ## Original 3D graph
 
 The original R analysis rendered this interactive `rgl` plot for the Czech Republic. The saved image shows unweighted averages of published subgroup percentages by survey question and response.
@@ -60,23 +77,5 @@ The original R analysis rendered this interactive `rgl` plot for the Czech Repub
 
 [Original 3D plotting code](https://github.com/Majeedraheem/LGBT-Discrimination-In-Europe-Analysis-/blob/6877e0e5e75502c530028b36ac8cea12a035dab7/LGBT_last_V.R#L254-L267) · [Original 3D healthcare pie chart](Images/Healthcare_access.png)
 
-The healthcare pie chart shows shares of summary rows. Use the validated healthcare chart above to interpret responses.
+The healthcare pie chart shows shares of summary rows. The verified healthcare results are listed above.
 
-## Verified findings from the presentation
-
-[Download the corrected presentation](Presentation_Validated.pptx) · [Browse all 12 reproducible graphics](Images/validated/)
-
-| Topic | Finding supported by the supplied tables |
-| --- | --- |
-| Sample composition | The sample-size table records 93,079 respondents. Subgroup counts describe the survey sample. |
-| Gender and sexual-orientation discrimination | The graphics include all 135 published country–subgroup “Yes” values for each question. The comparisons are descriptive and do not yield an overall country ranking. |
-| Location of last reported incident | Among published values for the gay subgroup, home versus street, square, or another public place was 10% versus 34% in the Czech Republic, 10% versus 34% in Finland, 15% versus 41% in Ireland, and 4% versus 69% in Latvia. These are responses about the last incident, with a different response base from overall incident prevalence. |
-| Healthcare access | For Austria, difficulty gaining access was reported by 2% in each of the lesbian and gay subgroups and 8% in the transgender subgroup. These are country–subgroup percentages for one answer. |
-| Public figures | In Cyprus, 74% in the gay subgroup strongly agreed that public figures speaking in support would help them feel more comfortable. This question is distinct from whether respondents perceived public figures as open about being LGBT. |
-| Daily life in the Czech Republic | The 3D chart shows published subgroup percentages by setting and answer. For school or university personnel, “Yes” values ranged from 15% to 23% across the five subgroups. |
-
-![Regenerated Czech Republic 3D graph](Images/validated/czech-daily-life-3d.png)
-
-[Incident locations](Images/validated/incident-locations.png) · [Home vs. public place](Images/validated/incident-home-public.png) · [Public-figure openness](Images/validated/public-figures-openness.png) · [Public-figure support](Images/validated/public-figures-support.png) · [Subgroup composition by country](Images/validated/subgroups-by-country.png)
-
-The original presentation remains linked under Project files. The corrected deck uses the regenerated graphics and documents the scope of each comparison.
