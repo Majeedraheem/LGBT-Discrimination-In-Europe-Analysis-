@@ -17,6 +17,14 @@ For the item on avoiding being open for fear of assault, threats, or harassment,
 
 Source: Question `e3`, answer `Public transport`, in the [analysis CSV](LGBT_ALL_1.csv). These percentages describe responses to a specific survey item. They do not measure incident rates or rank overall safety.
 
+## Original findings and report
+
+The original project explored reported discrimination, healthcare access, openness in public settings, and where respondents said their last incident happened.
+
+[Read the original findings](https://github.com/Majeedraheem/LGBT-Discrimination-In-Europe-Analysis-/blob/6877e0e5e75502c530028b36ac8cea12a035dab7/README.md#insights) · [Open the full analysis report](LGBT%20Analysis%20Report.docx) · [Browse the 21 original images](Images/)
+
+The original findings are included for reference. Some original charts count summary rows, and broad country rankings exceed what this survey can establish. The checked comparison above uses published responses to a specific survey item.
+
 ## Data and approach
 
 - The [2012 FRA online survey](https://fra.europa.eu/en/publications-and-resources/data-and-maps/survey-fundamental-rights-lesbian-gay-bisexual-and) included **93,079 respondents** across the 27 EU member states at the time and Croatia. FRA describes the sample as nonrepresentative.
