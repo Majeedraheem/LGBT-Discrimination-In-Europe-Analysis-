@@ -61,3 +61,22 @@ The original R analysis rendered this interactive `rgl` plot for the Czech Repub
 [Original 3D plotting code](https://github.com/Majeedraheem/LGBT-Discrimination-In-Europe-Analysis-/blob/6877e0e5e75502c530028b36ac8cea12a035dab7/LGBT_last_V.R#L254-L267) · [Original 3D healthcare pie chart](Images/Healthcare_access.png)
 
 The healthcare pie chart shows shares of summary rows. Use the validated healthcare chart above to interpret responses.
+
+## Verified findings from the presentation
+
+[Download the corrected presentation](Presentation_Validated.pptx) · [Browse all 12 reproducible graphics](Images/validated/)
+
+| Topic | Finding supported by the supplied tables |
+| --- | --- |
+| Sample composition | The sample-size table records 93,079 respondents. Subgroup counts describe the survey sample. |
+| Gender and sexual-orientation discrimination | The graphics include all 135 published country–subgroup “Yes” values for each question. The comparisons are descriptive and do not yield an overall country ranking. |
+| Location of last reported incident | Among published values for the gay subgroup, home versus street, square, or another public place was 10% versus 34% in the Czech Republic, 10% versus 34% in Finland, 15% versus 41% in Ireland, and 4% versus 69% in Latvia. These are responses about the last incident, with a different response base from overall incident prevalence. |
+| Healthcare access | For Austria, difficulty gaining access was reported by 2% in each of the lesbian and gay subgroups and 8% in the transgender subgroup. These are country–subgroup percentages for one answer. |
+| Public figures | In Cyprus, 74% in the gay subgroup strongly agreed that public figures speaking in support would help them feel more comfortable. This question is distinct from whether respondents perceived public figures as open about being LGBT. |
+| Daily life in the Czech Republic | The 3D chart shows published subgroup percentages by setting and answer. For school or university personnel, “Yes” values ranged from 15% to 23% across the five subgroups. |
+
+![Regenerated Czech Republic 3D graph](Images/validated/czech-daily-life-3d.png)
+
+[Incident locations](Images/validated/incident-locations.png) · [Home vs. public place](Images/validated/incident-home-public.png) · [Public-figure openness](Images/validated/public-figures-openness.png) · [Public-figure support](Images/validated/public-figures-support.png) · [Subgroup composition by country](Images/validated/subgroups-by-country.png)
+
+The original presentation remains linked under Project files. The corrected deck uses the regenerated graphics and documents the scope of each comparison.
