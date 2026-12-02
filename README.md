@@ -1,6 +1,6 @@
 # LGBT Discrimination in Europe | Survey Analysis in R
 
-How did reported discrimination, healthcare barriers, and openness in public settings vary across countries and LGBT subgroups? This project uses R to explore published results from the **2012 FRA survey of 93,079 respondents**.
+I built an R analysis and presentation using published results from the **2012 FRA survey of 93,079 respondents**. I compared reported discrimination, healthcare access, openness in public settings, and incident locations across countries and subgroups. The project shows how to identify where a follow-up investigation is warranted and how to check each survey comparison.
 
 [Corrected presentation](Presentation_Validated.pptx) · [Browse all 12 charts](Images/validated/) · [Run the R analysis](#reproduce-the-charts)
 
@@ -14,6 +14,8 @@ How did reported discrimination, healthcare barriers, and openness in public set
 | Croatia | 83% | 89% |
 
 Source: Question `e3`, answer `Public transport`, in the [analysis CSV](LGBT_ALL_1.csv). The percentages answer a specific survey question about openness.
+
+![Public transport responses by country and subgroup](Images/validated/public-transport.png)
 
 ## Verified findings from the presentation
 
@@ -34,7 +36,7 @@ The two horizontal axes show the **setting** and **answer**. The height shows th
 
 ![Regenerated Czech Republic 3D graph](Images/validated/czech-daily-life-3d.png)
 
-## Data and approach
+## How I verified it
 
 - The [2012 FRA online survey](https://fra.europa.eu/en/publications-and-resources/data-and-maps/survey-fundamental-rights-lesbian-gay-bisexual-and) included **93,079 respondents** across the 27 EU member states at the time and Croatia. FRA describes the sample as nonrepresentative.
 - The analysis CSV contains published percentages by country, subgroup, question, and answer. Respondent counts are available in a [separate sample-size table](datasets/LGBT_Survey_SubsetSize.csv). Question-specific denominators may differ from total subgroup counts.
@@ -48,6 +50,8 @@ The two horizontal axes show the **setting** and **answer**. The height shows th
 | [Source tables](datasets/) | Survey results grouped by topic and the sample-size table |
 | [Charts](Images/) | Original exploratory visualizations |
 | [Report](LGBT%20Analysis%20Report.docx) and [slides](Presentation1.pptx) | Original project deliverables |
+
+## What action this supports
 
 For policy or service decisions, start with the exact question, check its eligible response base and subgroup sample size, and verify whether newer survey waves show similar patterns.
 
